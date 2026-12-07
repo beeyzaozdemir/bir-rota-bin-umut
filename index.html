@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bir Rota, Bin Umut</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ÜST MENÜ / HEADER -->
+
+    <header>
+
+        <a class="brand" href="#">
+            BİR ROTA<span>↗</span>
+            <br>
+            BİN UMUT.
+        </a>
+
+        <nav>
+            <a href="#alanlar">Gönüllülük alanları</a>
+            <a href="#surec">Nasıl çalışır?</a>
+            <a href="#proje">Projemiz</a>
+        </nav>
+
+        <span class="tag">
+            AKDENİZ ÜNİVERSİTESİ / TDP
+        </span>
+
+    </header>
+
+
+    <main>
+
+        <!-- ANA SAYFA / HERO SECTION -->
+
+        <section class="hero">
+
+            <div>
+
+                
+
+                <h1>
+                    Yardımın
+                    <br>
+                    bir <em>rotası</em>
+                    <br>
+                    var.
+                </h1>
+
+                <p class="intro">
+                    Afet zamanlarında yardımların doğru yere ulaşması kadar, gönüllülerin doğru görevlerde yer alması da önemli. Becerilerine uygun alanı seç, dayanışmanın bir parçası ol.
+                </p>
+
+                <a class="cta" href="#alanlar">
+                    Görev alanlarını keşfet
+                    <span>↘</span>
+                </a>
+
+            </div>
+
+<div class="human-route">
+
+    <img
+        src="images/gonulluler.jpg"
+        alt="Yardım malzemelerini hazırlayan gönüllüler"
+        class="human-route-photo"
+    >
+
+    <div class="human-route-overlay"></div>
+
+    <svg class="human-route-map"
+         viewBox="0 0 600 550"
+         aria-hidden="true">
+
+        <path
+            class="human-route-line"
+            d="M80 420 H210 V280 H400 V130 H520"
+        />
+
+        <g class="human-route-dots">
+            <circle cx="80" cy="420" r="7"/>
+            <circle cx="210" cy="280" r="7"/>
+            <circle cx="400" cy="130" r="7"/>
+            <circle cx="520" cy="130" r="7"/>
+        </g>
+
+        <g class="human-route-labels">
+            <text x="45" y="460">01 / KABUL</text>
+            <text x="230" y="315">02 / DEPO</text>
+            <text x="300" y="100">03 / DAĞITIM</text>
+            <text x="430" y="170">04 / TESLİM</text>
+        </g>
+
+    </svg>
+
+    <div class="human-route-caption">
+        DAYANIŞMANIN ROTASI
+    </div>
+
+</div>
+
+
+            
+                
+
+        </section>
+
+
+        <!-- GÖNÜLLÜLÜK ALANLARI -->
+
+        <section id="alanlar" class="roles">
+
+            
+
+            <h2>
+                Sen hangi halkasın?
+            </h2>
+
+            <p>
+                Bir alan seç. İyiliğin rotasında yerini al.
+            </p>
+
+            <!--
+                Gönüllülük alanları JavaScript tarafından
+                otomatik olarak bu bölümde oluşturulacak.
+            -->
+
+            <div id="role-list"></div>
+
+        </section>
+
+
+        <!-- NASIL ÇALIŞIR? -->
+
+        <section id="surec" class="process">
+
+            
+
+            <h2>
+                Üç adımda dayanışma.
+            </h2>
+
+            <div class="steps route-steps">
+
+                <article>
+
+                    <b>01.</b>
+
+                    <h3>
+                        Alanını seç
+                    </h3>
+
+                    <p>
+                        Becerilerine uygun görevi belirle.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <b>02.</b>
+
+                    <h3>
+                        Bilgilerini paylaş
+                    </h3>
+
+                    <p>
+                        Kısa başvuru formunu doldur.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <b>03.</b>
+
+                    <h3>
+                        Koordinasyonu bekle
+                    </h3>
+
+                    <p>
+                        Gerçek sistemde ekip uygun görev için
+                        seninle iletişime geçer.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+<section id="proje" class="about about-enhanced">
+
+    <div class="about-content">
+
+        <span class="about-eyebrow">
+            PROJEMİZİN HİKÂYESİ
+        </span>
+
+        <h2>
+            Doğru insan<br>
+            Doğru görev<br>
+            <em>Doğru zaman</em>
+        </h2>
+
+        <p>
+            Afet anlarında yardım etmek kadar,
+            yardımı doğru şekilde organize etmek de önemlidir.
+        </p>
+
+        <p>
+          Bir Rota, Bin Umut; Akdeniz Üniversitesi Toplumsal Duyarlılık ve Katkı Projesi kapsamında geliştirilen, gönüllülerin bilgi, beceri ve imkânlarını afet lojistiğinin ihtiyaçlarıyla buluşturmayı amaçlayan bir öğrenci projesidir.  
+        </p>
+
+        <div class="about-university">
+            <strong>AKDENİZ ÜNİVERSİTESİ</strong>
+            
+        </div>
+
+    </div>
+
+    <figure class="about-visual">
+
+        <div class="about-image-frame">
+            <img src="images/foto2.jpg"
+                 alt="Yardım malzemelerinin hazırlanması"
+                 loading="lazy">
+        </div>
+
+        
+        </figcaption>
+
+    </figure>
+
+</section>
+        
+
+    </main>
+
+
+    <!-- ALT BÖLÜM / FOOTER -->
+
+    <footer>
+
+        Bir Rota, Bin Umut © 2026
+
+        
+
+    </footer>
+
+
+    <!-- GÖNÜLLÜ BAŞVURU PENCERESİ -->
+
+    <dialog id="application">
+
+        <button
+            class="close"
+            type="button"
+            aria-label="Kapat">
+
+            ×
+
+        </button>
+
+       
+
+        <!-- JavaScript seçilen kategorinin adını buraya yazacak -->
+
+        <div class="application-heading">
+
+    <div id="form-illustration"></div>
+
+    <h2 id="form-title"></h2>
+
+</div>
+
+        
+        </p>
+
+
+        <!-- BAŞVURU FORMU -->
+
+        <form id="volunteer-form">
+
+            <label>
+
+                 Ad Soyad
+
+                <input
+                    name="name"
+                    type="text"
+                    required
+                    maxlength="100"
+                    placeholder="Adınızı Soyadınızı Giriniz:"
+                >
+
+            </label>
+
+
+            <label>
+
+                 E-posta
+
+                <input
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="*****@example.com"
+                >
+
+            </label>
+
+
+            <label>
+
+                Uygunluk
+
+                <select name="availability" required>
+
+                    <option>Hafta içi</option>
+
+                    <option>Hafta sonu</option>
+
+                    <option>Her ikisi</option>
+
+                </select>
+
+            </label>
+
+
+            <!--
+                Seçilen gönüllülük kategorisine özel sorular
+                JavaScript tarafından buraya eklenecek.
+            -->
+
+            <div id="questions"></div>
+
+
+            <button class="cta" type="submit">
+
+                 Başvuruyu tamamla 
+
+            </button>
+
+        </form>
+
+
+        <!-- BAŞVURU SONUÇ MESAJI -->
+
+        <p id="result" role="status" hidden></p>
+
+    </dialog>
+
+</body>
+
+</html>
